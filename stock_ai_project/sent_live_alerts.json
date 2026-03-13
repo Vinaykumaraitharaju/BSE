@@ -1,0 +1,26 @@
+{
+  "HCLTECH.NS|SHORT|1325.4|orb_breakdown": {
+    "symbol": "HCLTECH.NS",
+    "trade_action": "SHORT",
+    "confidence_score": 95,
+    "sent_at": "2026-03-13 16:29:32"
+  },
+  "HEROMOTOCO.NS|SHORT|5206.0|orb_breakdown": {
+    "symbol": "HEROMOTOCO.NS",
+    "trade_action": "SHORT",
+    "confidence_score": 95,
+    "sent_at": "2026-03-13 16:29:33"
+  },
+  "WIPRO.NS|SHORT|197.58|orb_breakdown": {
+    "symbol": "WIPRO.NS",
+    "trade_action": "SHORT",
+    "confidence_score": 95.0,
+    "sent_at": "2026-03-13 16:31:46"
+  },
+  "M&M.NS|SHORT|2931.1|orb_breakdown": {
+    "symbol": "M&M.NS",
+    "trade_action": "SHORT",
+    "confidence_score": 95.0,
+    "sent_at": "2026-03-13 16:32:07"
+  }
+}
